@@ -479,3 +479,4 @@ print(testeKSl2)
 l3ks <- subset(dados, Store == "3", select = c(Weekly_Sales))
 testeKSl3 <- ks.test(l3ks,"pnorm",10,1,alternative="t")
 print(testeKSl3)
+
